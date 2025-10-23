@@ -2,7 +2,8 @@
 ● Скриншоты:
 BOOTSTRAP
 <img width="1904" height="851" alt="image" src="https://github.com/user-attachments/assets/6563f8a8-1bad-4999-bbc6-428f8e8c39cf" />
-<img width="1905" height="841" alt="image" src="https://github.com/user-attachments/assets/883eeed1-b588-4c25-b535-1ef83946a0a2" />
+<img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/5472601d-cce2-464e-9646-da7343ecda34" />
+
 TAILWIND
 <img width="1919" height="836" alt="image" src="https://github.com/user-attachments/assets/b56df1bb-6f3c-4f0d-9d9e-3a5139c5c2d2" />
 <img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/52da22ff-1e38-4c79-b30b-c1af96d193aa" />
