@@ -20,14 +20,17 @@ Bootstrap, в свою очередь проще. Он предоставляе�
 2. Пример кода одного и того же элемента (например, кнопки)
 
 Bootstrap:
+```
 <a href="#" class="btn btn-primary btn-lg shadow">
   <i class="bi bi-lightning-charge-fill"></i> Попробовать бесплатно
 </a>
-
+```
 Tailwind:
+```
 <a href="#" class="bg-accent hover:bg-yellow-400 text-black font-semibold py-3 px-8 rounded-full shadow-md transition transform hover:-translate-y-1">
   ⚡ Попробовать бесплатно
 </a>
+```
 Различия:
 В Bootstrap используется готовый компонент (btn btn-primary), и внешний вид определяется внутри фреймворка.
 В Tailwind внешний вид описывается напрямую классами (bg-accent, rounded-full, hover:-translate-y-1 и т.д.).
@@ -48,7 +51,7 @@ Tailwind:
 
 Я добавил дополнительный блок “Контакты”.
 Он содержит заголовок, текст и кнопку с почтой:
-
+```
 <section id="contact" class="py-5 text-center">
   <h2 class="fw-bold text-primary mb-4">Связаться с нами</h2>
   <p class="text-muted mb-4">Есть вопросы? Напишите нам — и мы ответим в течение дня!</p>
@@ -56,7 +59,7 @@ Tailwind:
     <i class="bi bi-envelope-fill"></i> support@aiassistant.pro
   </a>
 </section>
-
+```
 5. Какие запросы вы использовали для помощи ИИ? Насколько полезными были ответы?
 
 Использовал запросы к ИИ (ChatGPT):
