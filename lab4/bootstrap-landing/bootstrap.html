@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Assistant Pro — Умный помощник</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      background-color: #f8fafc;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #8b5cf6 100%);
+      color: white;
+      padding: 100px 0;
+    }
+
+    .hero h1 {
+      font-weight: 700;
+      font-size: 3rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* Кнопка */
+    .btn-accent {
+      background-color: #22c55e;
+      border: none;
+      color: white;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+    }
+
+    .btn-accent:hover {
+      background-color: #16a34a;
+    }
+
+    /* Карточки */
+    .card {
+      border: none;
+      border-radius: 16px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Цвета текста */
+    .text-primary {
+      color: #3b82f6 !important;
+    }
+
+    .text-secondary {
+      color: #06b6d4 !important;
+    }
+
+    /* Навбар */
+    .navbar {
+      background: linear-gradient(90deg, #06b6d4, #3b82f6);
+    }
+
+    .navbar-brand span {
+      color: #22c55e;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #3b82f6, #06b6d4);
+      color: #f1f5f9;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #22c55e;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ====== Навигация ====== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <i class="bi bi-robot"></i> AI <span>Assistant Pro</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">О продукте</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">Преимущества</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ====== HERO ====== -->
+<section class="hero text-center">
+  <div class="container mt-5">
+    <h1 class="mb-3">Ваш персональный AI-помощник</h1>
+    <p class="lead mb-4">Работайте умнее, учитесь быстрее, отдыхайте чаще — всё с AI Assistant Pro</p>
+    <a href="#" class="btn btn-accent btn-lg">
+      <i class="bi bi-lightning-charge-fill"></i> Попробовать бесплатно
+    </a>
+  </div>
+</section>
+
+<!-- ====== Описание ====== -->
+<section id="about" class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4 text-primary">Что такое AI Assistant Pro?</h2>
+    <p class="text-muted mx-auto" style="max-width: 700px;">
+      Это интеллектуальный помощник, который помогает в работе, учёбе и жизни. Он пишет тексты, создаёт презентации,
+      анализирует данные и экономит ваше время.
+    </p>
+  </div>
+</section>
+
+<!-- ====== Преимущества ====== -->
+<section id="features" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5 text-secondary">Почему именно мы?</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 text-center p-4">
+          <div class="card-body">
+            <i class="bi bi-cpu-fill text-primary" style="font-size: 3rem;"></i>
+            <h5 class="card-title mt-3">Интеллект</h5>
+            <p class="card-text">Современные алгоритмы обучены на миллиардах данных и выдают точные результаты.</p>
+            <a href="#" class="btn btn-outline-primary">Подробнее</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 text-center p-4">
+          <div class="card-body">
+            <i class="bi bi-speedometer2 text-info" style="font-size: 3rem;"></i>
+            <h5 class="card-title mt-3">Скорость</h5>
+            <p class="card-text">Результаты мгновенно, без задержек. Всё работает быстро и стабильно.</p>
+            <a href="#" class="btn btn-outline-info">Подробнее</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 text-center p-4">
+          <div class="card-body">
+            <i class="bi bi-ui-checks text-success" style="font-size: 3rem;"></i>
+            <h5 class="card-title mt-3">Удобство</h5>
+            <p class="card-text">Интерфейс прост и интуитивен. Не требует обучения — всё понятно сразу.</p>
+            <a href="#" class="btn btn-outline-success">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Контакты ====== -->
+<section id="contact" class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold text-primary mb-4">Связаться с нами</h2>
+    <p class="text-muted mb-4">Есть вопросы? Напишите нам — и мы ответим в течение дня!</p>
+    <a href="mailto:support@aiassistant.pro" class="btn btn-accent btn-lg">
+      <i class="bi bi-envelope-fill"></i> support@aiassistant.pro
+    </a>
+  </div>
+</section>
+
+<!-- ====== Футер ====== -->
+<footer class="text-center py-4 mt-4">
+  <div class="container">
+    <p class="mb-1">&copy; 2025 <b>AI Assistant Pro</b>. Все права защищены.</p>
+    <p>
+      <a href="#">Политика конфиденциальности</a> |
+      <a href="#">Условия использования</a>
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

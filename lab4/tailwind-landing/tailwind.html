@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Assistant Pro — Умный помощник</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Poppins"', 'sans-serif'],
+          },
+          colors: {
+            primary: '#7c3aed',    // фиолетовый
+            secondary: '#ec4899',  // розовый
+            accent: '#fcd34d',     // жёлтый акцент
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Шрифт Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-800">
+
+<!-- ====== Навбар ====== -->
+<nav class="bg-gradient-to-r from-primary to-secondary text-white fixed top-0 w-full z-50 shadow-lg">
+  <div class="container mx-auto flex justify-between items-center py-3 px-6">
+    <h1 class="text-xl font-semibold flex items-center gap-2">
+      🤖 <span class="font-bold text-accent">AI Assistant Pro</span>
+    </h1>
+    <ul class="hidden md:flex gap-6 text-sm font-medium">
+      <li><a href="#about" class="hover:text-accent transition">О продукте</a></li>
+      <li><a href="#features" class="hover:text-accent transition">Преимущества</a></li>
+      <li><a href="#contact" class="hover:text-accent transition">Контакты</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ====== HERO ====== -->
+<section class="bg-gradient-to-r from-primary to-secondary text-white text-center py-32 mt-12">
+  <div class="container mx-auto px-6">
+    <h1 class="text-5xl md:text-6xl font-extrabold mb-4">Ваш персональный AI-помощник</h1>
+    <p class="text-lg md:text-xl opacity-90 mb-8 max-w-2xl mx-auto">
+      Работайте умнее, учитесь быстрее, отдыхайте чаще — всё с <b>AI Assistant Pro</b>.
+    </p>
+    <a href="#" class="bg-accent hover:bg-yellow-400 text-black font-semibold py-3 px-8 rounded-full shadow-md transition transform hover:-translate-y-1">
+      ⚡ Попробовать бесплатно
+    </a>
+  </div>
+</section>
+
+<!-- ====== О ПРОДУКТЕ ====== -->
+<section id="about" class="py-20 text-center px-6 bg-white">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-3xl font-bold text-primary mb-6">Что такое AI Assistant Pro?</h2>
+    <p class="text-gray-600 text-lg leading-relaxed">
+      Это интеллектуальный помощник, который помогает вам в работе, учебе и творчестве. Он пишет тексты, анализирует данные и автоматизирует рутинные процессы — чтобы вы занимались только важным.
+    </p>
+  </div>
+</section>
+
+<!-- ====== ПРЕИМУЩЕСТВА ====== -->
+<section id="features" class="bg-gray-100 py-20">
+  <div class="container mx-auto px-6">
+    <h2 class="text-center text-3xl font-bold mb-12 text-primary">Почему именно мы?</h2>
+    <div class="flex flex-wrap justify-center gap-8">
+
+      <!-- Карточка 1 -->
+      <div class="bg-white rounded-2xl shadow-lg hover:-translate-y-2 transition transform w-80 text-center p-8 border-t-4 border-primary">
+        <div class="text-6xl mb-4">🧠</div>
+        <h3 class="text-xl font-semibold mb-2 text-primary">Мощный интеллект</h3>
+        <p class="text-gray-600 mb-4">Современная нейросеть обучена на миллиардах текстов, обеспечивая точные и осмысленные ответы.</p>
+        <a href="#" class="border border-primary text-primary hover:bg-primary hover:text-white px-5 py-2 rounded-lg transition">Подробнее</a>
+      </div>
+
+      <!-- Карточка 2 -->
+      <div class="bg-white rounded-2xl shadow-lg hover:-translate-y-2 transition transform w-80 text-center p-8 border-t-4 border-secondary">
+        <div class="text-6xl mb-4">⚙️</div>
+        <h3 class="text-xl font-semibold mb-2 text-secondary">Высокая скорость</h3>
+        <p class="text-gray-600 mb-4">Ответы появляются за доли секунды — без задержек и ожидания.</p>
+        <a href="#" class="border border-secondary text-secondary hover:bg-secondary hover:text-white px-5 py-2 rounded-lg transition">Подробнее</a>
+      </div>
+
+      <!-- Карточка 3 -->
+      <div class="bg-white rounded-2xl shadow-lg hover:-translate-y-2 transition transform w-80 text-center p-8 border-t-4 border-accent">
+        <div class="text-6xl mb-4">💡</div>
+        <h3 class="text-xl font-semibold mb-2 text-yellow-500">Простота и стиль</h3>
+        <p class="text-gray-600 mb-4">Интерфейс интуитивен — начните работу сразу, без обучения и настройки.</p>
+        <a href="#" class="border border-yellow-400 text-yellow-500 hover:bg-yellow-400 hover:text-black px-5 py-2 rounded-lg transition">Подробнее</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====== КОНТАКТЫ ====== -->
+<section id="contact" class="py-20 text-center px-6 bg-white">
+  <h2 class="text-3xl font-bold text-secondary mb-4">Связаться с нами</h2>
+  <p class="text-gray-600 mb-6">Есть вопросы? Напишите нам — и мы ответим в течение дня!</p>
+  <a href="mailto:support@aiassistant.pro" class="bg-gradient-to-r from-primary to-secondary text-white font-semibold py-3 px-8 rounded-full shadow-md transition transform hover:-translate-y-1">
+    ✉️ support@aiassistant.pro
+  </a>
+</section>
+
+<!-- ====== ФУТЕР ====== -->
+<footer class="bg-gradient-to-r from-primary to-secondary text-gray-200 text-center py-6">
+  <p class="mb-1">&copy; 2025 <b>AI Assistant Pro</b>. Все права защищены.</p>
+  <p>
+    <a href="#" class="hover:text-white">Политика конфиденциальности</a> |
+    <a href="#" class="hover:text-white">Условия использования</a>
+  </p>
+</footer>
+
+</body>
+</html>
